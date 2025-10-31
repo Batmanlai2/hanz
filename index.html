@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>HSK Ханз үгс</title>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">HSK Demo</div>
+    <div class="songolt">
+      <div class="hsk1">HSK 1</div>
+      <div class="hsk2">HSK 2</div>
+      <div class="hsk3">HSK 3</div>
+      <div class="hsk4">HSK 4</div>
+      <div class="daily">Өдрийн сургалт</div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Хайлт хийх...">
+    </div>
+
+    <div id="notification" class="hidden"></div>
+
+    <table id="wordTable">
+      <thead>
+        <tr>
+          <th>№</th>
+          <th>Үг</th>
+          <th>Pinyin</th>
+          <th>Үгийн аймаг</th>
+          <th>English</th>
+          <th>Монгол орчуулга</th>
+          <th>🔊</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <div class="days"></div>
+
+    <!-- Level & Badge -->
+    <div id="levelPanel" class="hidden">
+      <h2>🎯 Миний түвшин</h2>
+      <p id="levelName">Level: -</p>
+      <p id="badgeName">Badge: -</p>
+    </div>
+
+    <!-- Leaderboard -->
+    <div id="leaderboard" class="hidden">
+      <h2>🏆 Топ суралцагчид</h2>
+      <table>
+        <thead>
+          <tr><th>№</th><th>Нэр</th><th>Level</th><th>Оноо</th></tr>
+        </thead>
+        <tbody id="leaderTableBody"></tbody>
+      </table>
+    </div>
+
+    <!-- Quiz -->
+    <div id="quizSection" class="hidden">
+      <h2>🌙 Өдрийн шалгалт</h2>
+      <div id="quizContainer"></div>
+      <button id="submitQuiz">Илгээх</button>
+    </div>
+
+    <!-- Stats -->
+    <div id="statsPanel" class="hidden">
+      <h2>📊 Миний статистик</h2>
+      <ul id="statsList"></ul>
+    </div>
+  </div>
+
+  <div class="footer">© 2025 HSK Demo</div>
+
+  <!-- Firebase + App JS -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>

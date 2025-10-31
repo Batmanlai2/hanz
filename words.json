@@ -1,0 +1,12 @@
+[
+  {"word": "爱", "pinyin": "ài", "pos": "动", "eng": "to love", "mon": "хайрлах"},
+  {"word": "八", "pinyin": "bā", "pos": "数", "eng": "eight", "mon": "найм"},
+  {"word": "爸爸", "pinyin": "bàba", "pos": "名", "eng": "father", "mon": "аав"},
+  {"word": "杯子", "pinyin": "bēizi", "pos": "名", "eng": "cup; glass", "mon": "аяга, шил"},
+  {"word": "北京", "pinyin": "Běijīng", "pos": "名", "eng": "Beijing", "mon": "Бээжин"},
+  {"word": "本", "pinyin": "běn", "pos": "量", "eng": "measure word for books", "mon": "ном тоолох үг"},
+  {"word": "不", "pinyin": "bù", "pos": "副", "eng": "no, not", "mon": "үгүй"},
+  {"word": "菜", "pinyin": "cài", "pos": "名", "eng": "vegetable, dish", "mon": "ногоо, хоол"},
+  {"word": "茶", "pinyin": "chá", "pos": "名", "eng": "tea", "mon": "цай"},
+  {"word": "吃", "pinyin": "chī", "pos": "动", "eng": "to eat", "mon": "идэх"}
+]

@@ -1,0 +1,177 @@
+/* ====== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #1976d2;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.header .songolt {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.header .songolt div {
+  background-color: #ffffff33;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.header .songolt div:hover {
+  background-color: #ffffff66;
+}
+
+.main {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.search-container {
+  margin-bottom: 15px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#wordTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+#wordTable th, #wordTable td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+#wordTable th {
+  background-color: #1976d2;
+  color: white;
+}
+
+.days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.day {
+  background-color: #e0e0e0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.day:hover {
+  background-color: #b0bec5;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#notification {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #ffe082;
+  border-radius: 8px;
+}
+
+#quizSection {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #c8e6c9;
+  border-radius: 10px;
+}
+
+#quizContainer .quiz-question {
+  margin-bottom: 10px;
+}
+
+#quizContainer label {
+  cursor: pointer;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #1976d2;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+#statsPanel, #levelPanel, #leaderboard {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.footer {
+  text-align: center;
+  padding: 15px 0;
+  background-color: #1976d2;
+  color: white;
+  margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #wordTable th, #wordTable td {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  .header .songolt div {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+
+  .day {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  button {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
